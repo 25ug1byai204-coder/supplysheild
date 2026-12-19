@@ -1,0 +1,2 @@
+inventory_products,supplier_products,matching_products,unmatched_inventory,unmatched_suppliers,products_without_primary_supplier,missing_stock_ids,missing_supplier_ids
+500,500,500,0,0,0,0,0

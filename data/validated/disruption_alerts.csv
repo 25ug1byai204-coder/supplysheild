@@ -1,0 +1,21 @@
+scenario_id,product_id,alert_type,severity,root_cause
+TEST001,PROD0001,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST002,PROD0002,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST003,PROD0003,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST004,PROD0004,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST005,PROD0005,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST006,PROD0006,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST007,PROD0007,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST008,PROD0008,STOCKOUT_RISK,MEDIUM,Stock cover is 3.0 days; threshold is 5.0 days.
+TEST009,PROD0009,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST010,PROD0010,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST011,PROD0011,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST012,PROD0012,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST013,PROD0013,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST014,PROD0014,RISKY_SUPPLIER,MEDIUM,Supplier reliability is 0.45; threshold is 0.7.
+TEST015,PROD0015,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.
+TEST016,PROD0016,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.
+TEST017,PROD0017,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.
+TEST018,PROD0018,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.
+TEST019,PROD0019,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.
+TEST020,PROD0020,LATE_SHIPMENT,MEDIUM,Shipment delay is 5 days; threshold is 2.0 days.

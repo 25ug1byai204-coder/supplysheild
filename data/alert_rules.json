@@ -1,0 +1,6 @@
+{
+    "stockout_threshold_days": 5.0,
+    "supplier_reliability_threshold": 0.7,
+    "shipment_delay_threshold_days": 2.0,
+    "alert_severity": "MEDIUM"
+}

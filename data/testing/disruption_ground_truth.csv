@@ -1,0 +1,21 @@
+scenario_id,product_id,disruption_type,actual_disruption,injected,current_stock,daily_demand_units,stock_cover_days,reorder_point,supplier_name,reliability_score,expected_date,actual_date,delay_days,root_cause
+TEST001,PROD0001,STOCKOUT_RISK,1,True,15,5,3,4,BookSupply DE,0.86,,,0,Simulated demand exceeds available stock within 7 days
+TEST002,PROD0002,STOCKOUT_RISK,1,True,18,6,3,4,StyleSupply TR,0.85,,,0,Simulated demand exceeds available stock within 7 days
+TEST003,PROD0003,STOCKOUT_RISK,1,True,21,7,3,4,HomeGoods DE,0.76,,,0,Simulated demand exceeds available stock within 7 days
+TEST004,PROD0004,STOCKOUT_RISK,1,True,24,8,3,7,ElectroPrime EU,0.75,,,0,Simulated demand exceeds available stock within 7 days
+TEST005,PROD0005,STOCKOUT_RISK,1,True,27,9,3,5,FabricWorld CN,0.98,,,0,Simulated demand exceeds available stock within 7 days
+TEST006,PROD0006,STOCKOUT_RISK,1,True,30,10,3,3,CosmeticsCo KR,0.95,,,0,Simulated demand exceeds available stock within 7 days
+TEST007,PROD0007,STOCKOUT_RISK,1,True,33,11,3,3,BookSupply DE,0.84,,,0,Simulated demand exceeds available stock within 7 days
+TEST008,PROD0008,STOCKOUT_RISK,1,True,36,12,3,3,HealthSource SE,0.91,,,0,Simulated demand exceeds available stock within 7 days
+TEST009,PROD0009,RISKY_SUPPLIER,1,True,10,,,4,OutdoorPro CA,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST010,PROD0010,RISKY_SUPPLIER,1,True,20,,,5,SportSupply US,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST011,PROD0011,RISKY_SUPPLIER,1,True,6,,,7,CosmeticsCo KR,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST012,PROD0012,RISKY_SUPPLIER,1,True,33,,,10,TechSource Asia,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST013,PROD0013,RISKY_SUPPLIER,1,True,9,,,3,EuroFashion IT,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST014,PROD0014,RISKY_SUPPLIER,1,True,21,,,5,PlaySupply US,0.45,,,0,Supplier reliability deliberately reduced to 0.45 for testing
+TEST015,PROD0015,LATE_SHIPMENT,1,True,12,,,4,GlobalTech USA,0.81,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing
+TEST016,PROD0016,LATE_SHIPMENT,1,True,8,,,2,PaperSource NL,0.75,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing
+TEST017,PROD0017,LATE_SHIPMENT,1,True,57,,,11,SportSupply US,0.77,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing
+TEST018,PROD0018,LATE_SHIPMENT,1,True,7,,,4,ToyFactory CN,0.82,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing
+TEST019,PROD0019,LATE_SHIPMENT,1,True,17,,,8,BeautyLab FR,0.83,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing
+TEST020,PROD0020,LATE_SHIPMENT,1,True,14,,,3,PaperSource NL,0.9,2026-12-01,2026-12-06,5,Shipment deliberately delayed by 5 days for testing

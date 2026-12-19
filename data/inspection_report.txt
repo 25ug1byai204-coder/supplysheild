@@ -1,0 +1,216 @@
+
+============================================================
+FILE: inventory.csv
+============================================================
+
+Total rows: 500
+
+Total columns: 7
+
+Column names:
+['product_id', 'category', 'stock_units', 'reorder_point', 'warehouse_location', 'last_restock_date', 'supplier_lead_days']
+
+First 5 records:
+  product_id        category  ...  last_restock_date  supplier_lead_days
+0   PROD0001           Books  ...         2024-10-20                  16
+1   PROD0002        Clothing  ...         2024-10-14                  14
+2   PROD0003  Home & Kitchen  ...         2024-11-16                  23
+3   PROD0004     Electronics  ...         2024-12-15                  25
+4   PROD0005        Clothing  ...         2024-12-28                   9
+
+[5 rows x 7 columns]
+
+Missing values:
+product_id            0
+category              0
+stock_units           0
+reorder_point         0
+warehouse_location    0
+last_restock_date     0
+supplier_lead_days    0
+dtype: int64
+
+============================================================
+FILE: returns (1).csv
+============================================================
+
+Total rows: 7126
+
+Total columns: 8
+
+Column names:
+['return_id', 'transaction_id', 'customer_id', 'product_id', 'return_date', 'reason', 'refund_amount_usd', 'restocked']
+
+First 5 records:
+  return_id transaction_id  ... refund_amount_usd restocked
+0  RET00001      TXN000027  ...            794.91      True
+1  RET00002      TXN000050  ...            219.16     False
+2  RET00003      TXN000059  ...            370.60     False
+3  RET00004      TXN000082  ...            191.82      True
+4  RET00005      TXN000107  ...            655.67     False
+
+[5 rows x 8 columns]
+
+Missing values:
+return_id            0
+transaction_id       0
+customer_id          0
+product_id           0
+return_date          0
+reason               0
+refund_amount_usd    0
+restocked            0
+dtype: int64
+
+============================================================
+FILE: sales.csv
+============================================================
+
+Total rows: 180519
+
+Total columns: 53
+
+Column names:
+['Type', 'Days for shipping (real)', 'Days for shipment (scheduled)', 'Benefit per order', 'Sales per customer', 'Delivery Status', 'Late_delivery_risk', 'Category Id', 'Category Name', 'Customer City', 'Customer Country', 'Customer Email', 'Customer Fname', 'Customer Id', 'Customer Lname', 'Customer Password', 'Customer Segment', 'Customer State', 'Customer Street', 'Customer Zipcode', 'Department Id', 'Department Name', 'Latitude', 'Longitude', 'Market', 'Order City', 'Order Country', 'Order Customer Id', 'order date (DateOrders)', 'Order Id', 'Order Item Cardprod Id', 'Order Item Discount', 'Order Item Discount Rate', 'Order Item Id', 'Order Item Product Price', 'Order Item Profit Ratio', 'Order Item Quantity', 'Sales', 'Order Item Total', 'Order Profit Per Order', 'Order Region', 'Order State', 'Order Status', 'Order Zipcode', 'Product Card Id', 'Product Category Id', 'Product Description', 'Product Image', 'Product Name', 'Product Price', 'Product Status', 'shipping date (DateOrders)', 'Shipping Mode']
+
+First 5 records:
+       Type  ...   Shipping Mode
+0     DEBIT  ...  Standard Class
+1  TRANSFER  ...  Standard Class
+2      CASH  ...  Standard Class
+3     DEBIT  ...  Standard Class
+4   PAYMENT  ...  Standard Class
+
+[5 rows x 53 columns]
+
+Missing values:
+Type                                  0
+Days for shipping (real)              0
+Days for shipment (scheduled)         0
+Benefit per order                     0
+Sales per customer                    0
+Delivery Status                       0
+Late_delivery_risk                    0
+Category Id                           0
+Category Name                         0
+Customer City                         0
+Customer Country                      0
+Customer Email                        0
+Customer Fname                        0
+Customer Id                           0
+Customer Lname                        8
+Customer Password                     0
+Customer Segment                      0
+Customer State                        0
+Customer Street                       0
+Customer Zipcode                      3
+Department Id                         0
+Department Name                       0
+Latitude                              0
+Longitude                             0
+Market                                0
+Order City                            0
+Order Country                         0
+Order Customer Id                     0
+order date (DateOrders)               0
+Order Id                              0
+Order Item Cardprod Id                0
+Order Item Discount                   0
+Order Item Discount Rate              0
+Order Item Id                         0
+Order Item Product Price              0
+Order Item Profit Ratio               0
+Order Item Quantity                   0
+Sales                                 0
+Order Item Total                      0
+Order Profit Per Order                0
+Order Region                          0
+Order State                           0
+Order Status                          0
+Order Zipcode                    155679
+Product Card Id                       0
+Product Category Id                   0
+Product Description              180519
+Product Image                         0
+Product Name                          0
+Product Price                         0
+Product Status                        0
+shipping date (DateOrders)            0
+Shipping Mode                         0
+dtype: int64
+
+============================================================
+FILE: shipment.csv
+============================================================
+
+Total rows: 1000
+
+Total columns: 16
+
+Column names:
+['Timestamp', 'Asset_ID', 'Latitude', 'Longitude', 'Inventory_Level', 'Shipment_Status', 'Temperature', 'Humidity', 'Traffic_Status', 'Waiting_Time', 'User_Transaction_Amount', 'User_Purchase_Frequency', 'Logistics_Delay_Reason', 'Asset_Utilization', 'Demand_Forecast', 'Logistics_Delay']
+
+First 5 records:
+             Timestamp  Asset_ID  ...  Demand_Forecast  Logistics_Delay
+0  2024-03-20 00:11:14   Truck_7  ...              285                1
+1  2024-10-30 07:53:51   Truck_6  ...              174                1
+2  2024-07-29 18:42:48  Truck_10  ...              260                0
+3  2024-10-28 00:50:54   Truck_9  ...              160                1
+4  2024-09-27 15:52:58   Truck_7  ...              270                1
+
+[5 rows x 16 columns]
+
+Missing values:
+Timestamp                    0
+Asset_ID                     0
+Latitude                     0
+Longitude                    0
+Inventory_Level              0
+Shipment_Status              0
+Temperature                  0
+Humidity                     0
+Traffic_Status               0
+Waiting_Time                 0
+User_Transaction_Amount      0
+User_Purchase_Frequency      0
+Logistics_Delay_Reason     263
+Asset_Utilization            0
+Demand_Forecast              0
+Logistics_Delay              0
+dtype: int64
+
+============================================================
+FILE: supplier_costs (1).csv
+============================================================
+
+Total rows: 998
+
+Total columns: 12
+
+Column names:
+['product_id', 'category', 'supplier_name', 'supplier_rank', 'unit_cost_usd', 'ordering_cost_usd', 'annual_holding_cost_usd', 'holding_cost_pct', 'lead_time_days', 'min_order_qty', 'reliability_score', 'is_primary']
+
+First 5 records:
+  product_id        category  ... reliability_score  is_primary
+0   PROD0001           Books  ...              0.86        True
+1   PROD0001           Books  ...              0.95       False
+2   PROD0002        Clothing  ...              0.85        True
+3   PROD0003  Home & Kitchen  ...              0.76        True
+4   PROD0004     Electronics  ...              0.75        True
+
+[5 rows x 12 columns]
+
+Missing values:
+product_id                 0
+category                   0
+supplier_name              0
+supplier_rank              0
+unit_cost_usd              0
+ordering_cost_usd          0
+annual_holding_cost_usd    0
+holding_cost_pct           0
+lead_time_days             0
+min_order_qty              0
+reliability_score          0
+is_primary                 0
+dtype: int64

@@ -1,0 +1,11 @@
+scenario_id,product_id,disruption_type,actual_disruption,injected,current_stock,daily_demand_units,stock_cover_days,reorder_point,supplier_name,reliability_score,expected_date,actual_date,delay_days,root_cause
+NORMAL001,PROD0021,NORMAL,0,False,105,5,21,10,Supplier_1,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL002,PROD0022,NORMAL,0,False,110,5,22,10,Supplier_2,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL003,PROD0023,NORMAL,0,False,115,5,23,10,Supplier_3,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL004,PROD0024,NORMAL,0,False,120,5,24,10,Supplier_4,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL005,PROD0025,NORMAL,0,False,125,5,25,10,Supplier_5,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL006,PROD0026,NORMAL,0,False,130,5,26,10,Supplier_6,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL007,PROD0027,NORMAL,0,False,135,5,27,10,Supplier_7,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL008,PROD0028,NORMAL,0,False,140,5,28,10,Supplier_8,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL009,PROD0029,NORMAL,0,False,145,5,29,10,Supplier_9,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."
+NORMAL010,PROD0030,NORMAL,0,False,150,5,30,10,Supplier_10,0.85,2026-12-20,2026-12-20,0,"No disruption. Stock, supplier and shipment are normal."

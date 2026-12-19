@@ -1,0 +1,6 @@
+dataset,issue,count
+invalid_test_data,Negative stock,1
+invalid_test_data,Missing product ID,1
+invalid_test_data,Negative lead time,1
+invalid_test_data,Invalid reliability score,1
+invalid_test_data,Negative reorder level,1

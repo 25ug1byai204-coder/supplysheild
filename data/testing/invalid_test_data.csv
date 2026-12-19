@@ -1,0 +1,6 @@
+test_id,product_id,current_stock,reorder_level,lead_time_days,reliability_score,error_type
+BAD001,PROD0001,-50,20,10,0.9,Negative stock
+BAD002,,100,20,10,0.9,Missing product ID
+BAD003,PROD0003,100,20,-5,0.9,Negative lead time
+BAD004,PROD0004,100,20,10,1.5,Invalid reliability score
+BAD005,PROD0005,100,-10,10,0.9,Negative reorder level

@@ -1,0 +1,2 @@
+total_test_cases,true_positives,false_positives,false_negatives,true_negatives,precision_percent,recall_percent,accuracy_percent
+30,20,0,0,10,100.0,100.0,100.0
